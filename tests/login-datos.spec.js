@@ -4,6 +4,8 @@ import { LoginPage } from '../pages/LoginPage.js';
 const casos = [
   { nombre: 'usuario estándar', usuario: 'standard_user', password: 'secret_sauce', resultado: 'inventory.html' },
   { nombre: 'usuario bloqueado', usuario: 'locked_out_user', password: 'secret_sauce', resultado: 'error' },
+  { nombre: 'problem user', usuario: 'problem_user', password: 'secret_sauce', resultado: 'inventory.html' },
+
 ];
 
 for (const caso of casos) {
